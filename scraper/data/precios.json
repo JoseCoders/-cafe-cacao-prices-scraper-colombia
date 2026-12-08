@@ -1,218 +1,218 @@
 {
-  "generado": "2026-12-07T18:03:12.714Z",
+  "generado": "2026-12-08T06:57:04.421Z",
   "cafe": {
     "fuente": "FNC - Federación Nacional de Cafeteros",
     "url": "https://federaciondecafeteros.org/transparencia-fepc/",
     "en_vivo": true,
-    "timestamp": "2026-12-07T18:03:08.440Z",
-    "precio_carga": 2130000,
-    "precio_kg": 17040,
-    "precio_arroba": 213000,
-    "bolsa_ny": 267.95,
-    "tasa_cambio": 3500,
-    "fecha_precio": "2026-12-04",
+    "timestamp": "2026-12-08T06:56:58.522Z",
+    "precio_carga": 2135000,
+    "precio_kg": 17080,
+    "precio_arroba": 213500,
+    "bolsa_ny": 269.4,
+    "tasa_cambio": 3498.1,
+    "fecha_precio": "2026-12-07",
     "tabla_fr": [
       {
         "fr": 88,
-        "precio_carga": 2209209,
-        "precio_kg": 17674,
-        "precio_arroba": 220921,
-        "valor_excelso": 2187909,
+        "precio_carga": 2214549,
+        "precio_kg": 17716,
+        "precio_arroba": 221455,
+        "valor_excelso": 2193249,
         "valor_pasilla": 21300
       },
       {
         "fr": 89,
-        "precio_carga": 2205264,
-        "precio_kg": 17642,
-        "precio_arroba": 220526,
-        "valor_excelso": 2163264,
+        "precio_carga": 2210544,
+        "precio_kg": 17684,
+        "precio_arroba": 221054,
+        "valor_excelso": 2168544,
         "valor_pasilla": 42000
       },
       {
         "fr": 90,
-        "precio_carga": 2188679,
-        "precio_kg": 17509,
-        "precio_arroba": 218868,
-        "valor_excelso": 2139279,
+        "precio_carga": 2193900,
+        "precio_kg": 17551,
+        "precio_arroba": 219390,
+        "valor_excelso": 2144500,
         "valor_pasilla": 49400
       },
       {
         "fr": 91,
-        "precio_carga": 2171234,
-        "precio_kg": 17370,
-        "precio_arroba": 217123,
-        "valor_excelso": 2115734,
+        "precio_carga": 2176398,
+        "precio_kg": 17411,
+        "precio_arroba": 217640,
+        "valor_excelso": 2120898,
         "valor_pasilla": 55500
       },
       {
         "fr": 92,
-        "precio_carga": 2157349,
-        "precio_kg": 17259,
-        "precio_arroba": 215735,
-        "valor_excelso": 2092849,
+        "precio_carga": 2162458,
+        "precio_kg": 17300,
+        "precio_arroba": 216246,
+        "valor_excelso": 2097958,
         "valor_pasilla": 64500
       },
       {
         "fr": 93,
-        "precio_carga": 2142305,
-        "precio_kg": 17138,
-        "precio_arroba": 214231,
-        "valor_excelso": 2070405,
+        "precio_carga": 2147358,
+        "precio_kg": 17179,
+        "precio_arroba": 214736,
+        "valor_excelso": 2075458,
         "valor_pasilla": 71900
       },
       {
         "fr": 94,
-        "precio_carga": 2130000,
-        "precio_kg": 17040,
-        "precio_arroba": 213000,
-        "valor_excelso": 2048400,
+        "precio_carga": 2135000,
+        "precio_kg": 17080,
+        "precio_arroba": 213500,
+        "valor_excelso": 2053400,
         "valor_pasilla": 81600
       },
       {
         "fr": 95,
-        "precio_carga": 2116136,
-        "precio_kg": 16929,
-        "precio_arroba": 211614,
-        "valor_excelso": 2026836,
+        "precio_carga": 2121083,
+        "precio_kg": 16969,
+        "precio_arroba": 212108,
+        "valor_excelso": 2031783,
         "valor_pasilla": 89300
       },
       {
         "fr": 96,
-        "precio_carga": 2101711,
-        "precio_kg": 16814,
-        "precio_arroba": 210171,
-        "valor_excelso": 2005711,
+        "precio_carga": 2106607,
+        "precio_kg": 16853,
+        "precio_arroba": 210661,
+        "valor_excelso": 2010607,
         "valor_pasilla": 96000
       },
       {
         "fr": 97,
-        "precio_carga": 2090227,
-        "precio_kg": 16722,
-        "precio_arroba": 209023,
-        "valor_excelso": 1985027,
+        "precio_carga": 2095072,
+        "precio_kg": 16761,
+        "precio_arroba": 209507,
+        "valor_excelso": 1989872,
         "valor_pasilla": 105200
       },
       {
         "fr": 98,
-        "precio_carga": 2077283,
-        "precio_kg": 16618,
-        "precio_arroba": 207728,
-        "valor_excelso": 1964783,
+        "precio_carga": 2082079,
+        "precio_kg": 16657,
+        "precio_arroba": 208208,
+        "valor_excelso": 1969579,
         "valor_pasilla": 112500
       },
       {
         "fr": 99,
-        "precio_carga": 2066359,
-        "precio_kg": 16531,
-        "precio_arroba": 206636,
-        "valor_excelso": 1944759,
+        "precio_carga": 2071106,
+        "precio_kg": 16569,
+        "precio_arroba": 207111,
+        "valor_excelso": 1949506,
         "valor_pasilla": 121600
       },
       {
         "fr": 100,
-        "precio_carga": 2053495,
-        "precio_kg": 16428,
-        "precio_arroba": 205350,
-        "valor_excelso": 1925395,
+        "precio_carga": 2058195,
+        "precio_kg": 16466,
+        "precio_arroba": 205820,
+        "valor_excelso": 1930095,
         "valor_pasilla": 128100
       }
     ],
     "ciudades": [
       {
         "ciudad": "ARMENIA",
-        "carga": 2130500,
-        "kg": 17044,
-        "arroba": 213050
+        "carga": 2135500,
+        "kg": 17084,
+        "arroba": 213550
       },
       {
         "ciudad": "BOGOTÁ",
-        "carga": 2129250,
-        "kg": 17034,
-        "arroba": 212925
+        "carga": 2134250,
+        "kg": 17074,
+        "arroba": 213425
       },
       {
         "ciudad": "BUCARAMANGA",
-        "carga": 2128875,
-        "kg": 17031,
-        "arroba": 212888
+        "carga": 2133875,
+        "kg": 17071,
+        "arroba": 213388
       },
       {
         "ciudad": "BUGA",
-        "carga": 2131250,
-        "kg": 17050,
-        "arroba": 213125
+        "carga": 2136250,
+        "kg": 17090,
+        "arroba": 213625
       },
       {
         "ciudad": "CHINCHINÁ",
-        "carga": 2130375,
-        "kg": 17043,
-        "arroba": 213038
+        "carga": 2135375,
+        "kg": 17083,
+        "arroba": 213538
       },
       {
         "ciudad": "CÚCUTA",
-        "carga": 2128375,
-        "kg": 17027,
-        "arroba": 212838
+        "carga": 2133375,
+        "kg": 17067,
+        "arroba": 213338
       },
       {
         "ciudad": "IBAGUÉ",
-        "carga": 2129625,
-        "kg": 17037,
-        "arroba": 212963
+        "carga": 2134625,
+        "kg": 17077,
+        "arroba": 213463
       },
       {
         "ciudad": "MANIZALES",
-        "carga": 2130375,
-        "kg": 17043,
-        "arroba": 213038
+        "carga": 2135375,
+        "kg": 17083,
+        "arroba": 213538
       },
       {
         "ciudad": "MEDELLÍN",
-        "carga": 2129625,
-        "kg": 17037,
-        "arroba": 212963
+        "carga": 2134625,
+        "kg": 17077,
+        "arroba": 213463
       },
       {
         "ciudad": "NEIVA",
-        "carga": 2128750,
-        "kg": 17030,
-        "arroba": 212875
+        "carga": 2133750,
+        "kg": 17070,
+        "arroba": 213375
       },
       {
         "ciudad": "PAMPLONA",
-        "carga": 2128500,
-        "kg": 17028,
-        "arroba": 212850
+        "carga": 2133500,
+        "kg": 17068,
+        "arroba": 213350
       },
       {
         "ciudad": "PASTO",
-        "carga": 2128500,
-        "kg": 17028,
-        "arroba": 212850
+        "carga": 2133500,
+        "kg": 17068,
+        "arroba": 213350
       },
       {
         "ciudad": "PEREIRA",
-        "carga": 2130375,
-        "kg": 17043,
-        "arroba": 213038
+        "carga": 2135375,
+        "kg": 17083,
+        "arroba": 213538
       },
       {
         "ciudad": "POPAYÁN",
-        "carga": 2130625,
-        "kg": 17045,
-        "arroba": 213063
+        "carga": 2135625,
+        "kg": 17085,
+        "arroba": 213563
       },
       {
         "ciudad": "SANTA MARTA",
-        "carga": 2132125,
-        "kg": 17057,
-        "arroba": 213213
+        "carga": 2137125,
+        "kg": 17097,
+        "arroba": 213713
       },
       {
         "ciudad": "VALLEDUPAR",
-        "carga": 2129750,
-        "kg": 17038,
-        "arroba": 212975
+        "carga": 2134750,
+        "kg": 17078,
+        "arroba": 213475
       }
     ],
     "semaforo": "normal"
@@ -220,12 +220,12 @@
   "cacao": {
     "fuente": "ICE Futures / Yahoo Finance",
     "en_vivo": true,
-    "precio_usd_ton": 5574,
-    "tasa_cambio": 3523.12,
-    "timestamp": "2026-12-07T18:03:08.482Z",
-    "precio_cop_ton": 19637871,
-    "precio_cop_kg": 19638,
-    "precio_arroba": 245475,
+    "precio_usd_ton": 5390,
+    "tasa_cambio": 3490.52,
+    "timestamp": "2026-12-08T06:56:58.549Z",
+    "precio_cop_ton": 18813903,
+    "precio_cop_kg": 18814,
+    "precio_arroba": 235175,
     "semaforo": "normal"
   }
 }
