@@ -1,10 +1,10 @@
 {
-  "generado": "2026-12-13T07:14:11.635Z",
+  "generado": "2026-12-14T00:23:57.402Z",
   "cafe": {
     "fuente": "FNC - Federación Nacional de Cafeteros",
     "url": "https://federaciondecafeteros.org/transparencia-fepc/",
     "en_vivo": true,
-    "timestamp": "2026-12-13T07:14:06.705Z",
+    "timestamp": "2026-12-14T00:23:52.603Z",
     "precio_carga": 2140000,
     "precio_kg": 17120,
     "precio_arroba": 214000,
@@ -222,7 +222,7 @@
     "en_vivo": true,
     "precio_usd_ton": 5109,
     "tasa_cambio": 3507.07,
-    "timestamp": "2026-12-13T07:14:06.733Z",
+    "timestamp": "2026-12-14T00:23:52.630Z",
     "precio_cop_ton": 17917621,
     "precio_cop_kg": 17918,
     "precio_arroba": 223975,
