@@ -1,10 +1,10 @@
 {
-  "generado": "2026-12-19T23:40:31.489Z",
+  "generado": "2026-12-20T03:06:03.813Z",
   "cafe": {
     "fuente": "FNC - Federación Nacional de Cafeteros",
     "url": "https://federaciondecafeteros.org/transparencia-fepc/",
     "en_vivo": true,
-    "timestamp": "2026-12-19T23:40:26.472Z",
+    "timestamp": "2026-12-20T03:05:58.449Z",
     "precio_carga": 2185000,
     "precio_kg": 17480,
     "precio_arroba": 218500,
@@ -219,14 +219,13 @@
   },
   "cacao": {
     "fuente": "ICE Futures / Yahoo Finance",
-    "en_vivo": false,
-    "precio_usd_ton": 8800,
-    "tasa_cambio": 4200,
-    "timestamp": "2026-12-19T23:40:26.495Z",
-    "error": "Request failed with status code 503",
-    "precio_cop_ton": 36960000,
-    "precio_cop_kg": 36960,
-    "precio_arroba": 462000,
-    "semaforo": "alto"
+    "en_vivo": true,
+    "precio_usd_ton": 5658,
+    "tasa_cambio": 3445.69,
+    "timestamp": "2026-12-20T03:05:58.478Z",
+    "precio_cop_ton": 19495714,
+    "precio_cop_kg": 19496,
+    "precio_arroba": 243700,
+    "semaforo": "normal"
   }
 }
